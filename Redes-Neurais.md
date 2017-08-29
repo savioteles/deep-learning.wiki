@@ -5,3 +5,24 @@ A rede neural artificial é um processador maciçamente paralelamente distribuí
 Os elementos básicos de um neurônio podem ser vistos na Figura 1, apresentando a transformação dos estímulos em uma informação, através do recebimento dos sinais de entrada, da respectiva ponderação pelas sinapses (pesos), da adição ocorrida dentro do elemento principal (bias) e da restrição na amplitude de saída de acordo com a função de ativação do mesmo.
 
 ![**Figura 1** - Modelo de Neurônio Artificial](http://www.gsigma.ufsc.br/~popov/aulas/rna/neuronio_artificial/neuronio_artificial.jpg)
+
+O modelo de um neurônio artificial consiste de:
+1. Um conjunto de sinapses, cada uma delas caracterizada por um peso característico que pode assumir valores positivos e negativos. Um sinal x<sub>j</sub> na entrada da sinapse j conectada ao neurônio k é multiplicado pelo peso sináptico w<sub>kj</sub>. 
+2. Um combinador linear para somar os sinais de entrada, ponderados pela respectiva sinapse do neurônio.
+3. Uma função de ativação para limitar a amplitude permitida do sinal de saída a algum valor finito.
+
+O modelo neuronal apresentado na Figura 1 inclui também um bias, representado por b<sub>k</sub>, que tem o efeito de aumentar ou diminuir a entrada líquida da função de ativação. Em termos matemáticos, um neurônio k pode ser descrito da seguinte forma:
+
+(1)      u<sub>k</sub> = w<sub>k1</sub> * x<sub>1</sub> + ... + w<sub>km</sub> * x<sub>m</sub>
+
+(2)      ϕ(u<sub>k</sub> + b<sub>k</sub>)
+
+onde:
+- x<sub>1</sub>, ..., x<sub>m</sub> são os sinais de entrada; 
+- w<sub>k1</sub>, ..., w<sub>km</sub> são os pesos sinápticos do neurônio k;
+- u<sub>k</sub> é a saída do combinador linear devida aos sinais de entrada;
+- b<sub>k</sub> é a polarização ou bias;
+- ϕ (.) é a função de ativação e
+- y<sub>k</sub> é o sinal de saída do neurônio
+
+O uso da polarização ou bias tem o efeito de aplicar uma transformação à saída u<sub>k</sub> do combinador linear conforme: v<sub>k</sub> = u<sub>k</sub> + b<sub>k</sub>. Dependendo se o valor do bias b<sub>k</sub> for positivo ou negativo, a relação entre o potencial de ativação v<sub>k</sub> do neurônio k e a saída do combinador linear u<sub>k</sub> é modificado, conforme pode ser visto na Figura 2. Como resultado desta transformação, o gráfico de v<sub>k</sub> em função de u<sub>k</sub> não passa mais pela origem. 
