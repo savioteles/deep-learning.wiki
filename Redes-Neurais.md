@@ -27,7 +27,7 @@ onde:
 
 O uso da polarização ou bias tem o efeito de aplicar uma transformação à saída u<sub>k</sub> do combinador linear conforme: v<sub>k</sub> = u<sub>k</sub> + b<sub>k</sub>. Dependendo se o valor do bias b<sub>k</sub> for positivo ou negativo, a relação entre o potencial de ativação v<sub>k</sub> do neurônio k e a saída do combinador linear u<sub>k</sub> é modificado, conforme pode ser visto na Figura 2. Como resultado desta transformação, o gráfico de v<sub>k</sub> em função de u<sub>k</sub> não passa mais pela origem. 
 
-<p align="center"><img src="https://github.com/savioteles/deep-learning/blob/master/doc/figs/bias.png" width="40%" height="40%"></p><p align="center"><em><b>Figura 2</b>: Transformação afim produzida pela presença de um bias</em></p>
+<p align="center"><img src="https://github.com/savioteles/deep-learning/blob/master/doc/figs/bias.png" width="50%" height="50%"></p><p align="center"><em><b>Figura 2</b>: Transformação afim produzida pela presença de um bias</em></p>
 
 Podemos reformular o neurônio k, como pode ser visto na Figura 3, onde o efeito do bias é levado em conta de duas maneiras: 1) adicionando um novo sinal fixo em +1 e 2) adicionando um novo peso sináptico igual ao bias b<sub>k</sub>. Embora os modelos da Figura 1 e Figura 3 sejam diferentes na aparência, eles são matematicamente equivalentes.
 
