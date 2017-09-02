@@ -31,4 +31,4 @@ O uso da polarização ou bias tem o efeito de aplicar uma transformação à sa
 
 Podemos reformular o neurônio k, como pode ser visto na Figura 3, onde o efeito do bias é levado em conta de duas maneiras: 1) adicionando um novo sinal fixo em +1 e 2) adicionando um novo peso sináptico igual ao bias b<sub>k</sub>. Embora os modelos da Figura 1 e Figura 3 sejam diferentes na aparência, eles são matematicamente equivalentes.
 
-<p align="center"><img src="https://github.com/savioteles/deep-learning/blob/master/doc/figs/neuronio_bias.png" width="50%" height="50%"></p><p align="center"><em><b>Figura 3</b> - Modelo não-linear de um neurônio</em></p>
+<p align="center"><img src="https://github.com/savioteles/deep-learning/blob/master/doc/figs/neuronio_bias.png" width="60%" height="60%"></p><p align="center"><em><b>Figura 3</b> - Modelo não-linear de um neurônio</em></p>
