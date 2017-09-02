@@ -4,7 +4,7 @@ A rede neural artificial é um processador maciçamente paralelamente distribuí
 
 Os elementos básicos de um neurônio podem ser vistos na Figura 1, apresentando a transformação dos estímulos em uma informação, através do recebimento dos sinais de entrada, da respectiva ponderação pelas sinapses (pesos), da adição ocorrida dentro do elemento principal (bias) e da restrição na amplitude de saída de acordo com a função de ativação do mesmo.
 
-![**Figura 1** - Modelo de Neurônio Artificial](http://www.gsigma.ufsc.br/~popov/aulas/rna/neuronio_artificial/neuronio_artificial.jpg)
+<p align="center"><img src="http://www.gsigma.ufsc.br/~popov/aulas/rna/neuronio_artificial/neuronio_artificial.jpg" height="250" width="450"></p><p align="center"><em><b>Figura 1</b> - Modelo de Neurônio Artificial</em></p>
 
 O modelo de um neurônio artificial consiste de:
 1. Um conjunto de sinapses, cada uma delas caracterizada por um peso característico que pode assumir valores positivos e negativos. Um sinal x<sub>j</sub> na entrada da sinapse j conectada ao neurônio k é multiplicado pelo peso sináptico w<sub>kj</sub>. 
@@ -26,3 +26,9 @@ onde:
 - y<sub>k</sub> é o sinal de saída do neurônio
 
 O uso da polarização ou bias tem o efeito de aplicar uma transformação à saída u<sub>k</sub> do combinador linear conforme: v<sub>k</sub> = u<sub>k</sub> + b<sub>k</sub>. Dependendo se o valor do bias b<sub>k</sub> for positivo ou negativo, a relação entre o potencial de ativação v<sub>k</sub> do neurônio k e a saída do combinador linear u<sub>k</sub> é modificado, conforme pode ser visto na Figura 2. Como resultado desta transformação, o gráfico de v<sub>k</sub> em função de u<sub>k</sub> não passa mais pela origem. 
+
+<p align="center"><img src="https://github.com/savioteles/deep-learning/blob/master/doc/figs/bias.png" width="40%" height="40%"></p><p align="center"><em><b>Figura 2</b>: Transformação afim produzida pela presença de um bias</em></p>
+
+Podemos reformular o neurônio k, como pode ser visto na Figura 3, onde o efeito do bias é levado em conta de duas maneiras: 1) adicionando um novo sinal fixo em +1 e 2) adicionando um novo peso sináptico igual ao bias b<sub>k</sub>. Embora os modelos da Figura 1 e Figura 3 sejam diferentes na aparência, eles são matematicamente equivalentes.
+
+<p align="center"><img src="https://github.com/savioteles/deep-learning/blob/master/doc/figs/neuronio_bias.png" width="50%" height="50%"></p><p align="center"><em><b>Figura 3</b> - Modelo não-linear de um neurônio</em></p>
